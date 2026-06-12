@@ -1,0 +1,76 @@
+
+Size: 256 bytes
+AEAD 1305 basic opt: 3041 cycles
+AEAD 1305 basic opt IOPs: 2049
+
+Size: 512 bytes
+AEAD 1305 basic opt: 5464 cycles
+AEAD 1305 basic opt IOPs: 2993
+
+Size: 1024 bytes
+AEAD 1305 basic opt: 10309 cycles
+AEAD 1305 basic opt IOPs: 4881
+
+Size: 2048 bytes
+AEAD 1305 basic opt: 20040 cycles
+AEAD 1305 basic opt IOPs: 8657
+
+Size: 4096 bytes
+AEAD 1305 basic opt: 39399 cycles
+AEAD 1305 basic opt IOPs: 16209
+
+Size: 8192 bytes
+AEAD 1305 basic opt: 78082 cycles
+AEAD 1305 basic opt IOPs: 31313
+
+Size: 16384 bytes
+AEAD 1305 basic opt: 156446 cycles
+AEAD 1305 basic opt IOPs: 61521
+
+Size: 32768 bytes
+AEAD 1305 basic opt: 314963 cycles
+AEAD 1305 basic opt IOPs: 121937
+
+Size: 65536 bytes
+AEAD 1305 basic opt: 630750 cycles
+AEAD 1305 basic opt IOPs: 242769
+
+Size: 131072 bytes
+AEAD 1305 basic opt: 1260868 cycles
+AEAD 1305 basic opt IOPs: 484433
+
+Size: 262144 bytes
+AEAD 1305 basic opt: 2524585 cycles
+AEAD 1305 basic opt IOPs: 967761
+
+Size: 524288 bytes
+AEAD 1305 basic opt: 5083702 cycles
+AEAD 1305 basic opt IOPs: 1934417
+
+Size: 1048576 bytes
+AEAD 1305 basic opt: 10228527 cycles
+AEAD 1305 basic opt IOPs: 3867729
+
+Size: 2097152 bytes
+AEAD 1305 basic opt: 20552940 cycles
+AEAD 1305 basic opt IOPs: 7734353
+
+Size: 4194304 bytes
+AEAD 1305 basic opt: 41317276 cycles
+AEAD 1305 basic opt IOPs: 15467601
+
+Size: 8388608 bytes
+AEAD 1305 basic opt: 82628687 cycles
+AEAD 1305 basic opt IOPs: 30934097
+
+Size: 16777216 bytes
+AEAD 1305 basic opt: 165394342 cycles
+AEAD 1305 basic opt IOPs: 61867089
+
+Size: 33554432 bytes
+AEAD 1305 basic opt: 369068533 cycles
+AEAD 1305 basic opt IOPs: 123733073
+
+Size: 67108864 bytes
+AEAD 1305 basic opt: 738253249 cycles
+AEAD 1305 basic opt IOPs: 247465041

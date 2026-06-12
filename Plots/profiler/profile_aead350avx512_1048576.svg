@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect x="0.0" y="0.0" width="1600.0" height="900.0" rx="0.0" fill="#FFFFFF"/>
+<text x="96.0" y="92.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="52" fill="#101828" font-weight="700" text-anchor="start">CHACHA20 AEAD 350 AVX512</text>
+<rect x="96.0" y="126.0" width="570.0" height="104.0" rx="8.0" fill="#FFFFFF" stroke="#EAECF0" stroke-width="1"/>
+<text x="124.0" y="166.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" fill="#101828" font-weight="700" text-anchor="start">total function call</text>
+<text x="124.0" y="198.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#667085" font-weight="600" text-anchor="start">min 2383.180 | mean 2457.513 | max 3623.522 us</text>
+<text x="96.0" y="344.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">1.</text>
+<text x="138.0" y="344.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">function call</text>
+<text x="138.0" y="368.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#667085" font-weight="600" text-anchor="start">min 2383.180 | mean 2457.513 | max 3623.522 us</text>
+<rect x="526.0" y="325.0" width="808.0" height="34.0" rx="6.0" fill="#F2F4F7"/>
+<rect x="526.0" y="325.0" width="808.0" height="34.0" rx="6.0" fill="#2457C5"/>
+<text x="1358.0" y="348.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#101828" font-weight="700" text-anchor="start">100.0%</text>
+<text x="1504.0" y="866.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#98A2B3" font-weight="500" text-anchor="end">Plaintext size: 1048576 bytes</text>
+</svg>

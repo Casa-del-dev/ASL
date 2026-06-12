@@ -1,0 +1,11 @@
+aead1305baseline
+aead1305inlined
+aead1305basicopt
+aead1305aliasing
+aead1305advancedopt
+aead1305intrinsics
+aead1305optintrinsics
+aead13054blocks
+aead1305avx512
+aead1305best
+aead1305openssl

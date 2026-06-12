@@ -1,0 +1,43 @@
+IOPS:
+	don't count pointer updates
+	Don't count manulally (see later)
+cycles:
+	can use tsc
+roof:
+	intel manual (schema)
+	Look at ALU, integer shift, ...
+	Vector too
+	quello che il computer sa fare, (prob 5 ops/cycles)
+Bandwidth:
+	o teorico o pratico
+OpenSSL
+	cachegrind? callgrind? mybe counts vector instructions (then multiply by number of ops it represents)
+	Otherwise use own number of ops (estimate)
+Horner unsaturated limb ILP (guardare le slide del paper, sulla repo?)
+Blocks:
+	provare altri numeri di blocks
+AVX512!!
+Perf può contare packed instructions (da verificare)
+Oppure dump assembly e contare
+Alignment:
+	OpenSSL controlla da solo prob
+	ASSUME ALIGNMENT!
+	
+	
+	
+Final report:
+	runtime, performance, roofline, (throughput)
+	
+Plots for final presentation:
+	Add one line at a time (on multiple slides)
+	
+
+How is the project graded? (from the FAQ)
+
+Note that the project should be essentially finished by the time of the final presentations. The main basis for the grade is the final report, augmented with the information we got from the presentation, the one-on-one meetings, and the code in your repository. However, the report is the main basis for the grade, so your meetings can be very good, but that does not help if the report is bad.
+
+Grading projects is never a precise science, but we do it carefully in a meeting where all projects are discussed and compared. In particular, we also carefully rank projects of the same topic, which is kn own to improve the outcome (see the book Noise by Sunstein, Kahneman, Sibony). Besides performing various runtime optimizations it is important to be also analytical, i.e., try to reason about and understand measured effects on runtime performance and the limits of what is possible. The project system provides a step by step guide. We understand that every project is different and that some techniques or analyses may not apply.
+
+Note that every project member has to contribute to performance optimizations. Some infrastructure for benchmarking and testingt is needed in a project, but does not count towards the grade.
+
+We may reduce the grade for team members that did not contribute properly. If this happens, we make sure that the other team members are not disadvantaged. The project grade (as points out of 100) is communicated after the grade conference upon request.

@@ -1,0 +1,16 @@
+
+Profile: AEAD 350 unroll
+Total:   444.296 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.005        0.000        0.053        0.300    0.00%
+2 one-time MAC key                  0.017        0.100        0.173        0.500    0.00%
+3 encrypt plaintext               195.980     1902.300     1959.801     2880.400   44.12%
+4 compute Poly350 tag             226.841     2210.400     2268.408     3078.300   51.06%
+5 other overhead                   21.383      174.500      213.831      304.400    4.81%
+
+Function:       AEAD 350 unroll
+Profile style:  internal phases
+Plaintext size: 1048576 bytes
+Measured runs:  100

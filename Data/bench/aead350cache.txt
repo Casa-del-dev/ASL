@@ -1,0 +1,76 @@
+
+Size: 256 bytes
+AEAD 350 cache: 5193 cycles
+AEAD 350 cache IOPs: 8452
+
+Size: 512 bytes
+AEAD 350 cache: 9494 cycles
+AEAD 350 cache IOPs: 16272
+
+Size: 1024 bytes
+AEAD 350 cache: 18023 cycles
+AEAD 350 cache IOPs: 31912
+
+Size: 2048 bytes
+AEAD 350 cache: 35094 cycles
+AEAD 350 cache IOPs: 63192
+
+Size: 4096 bytes
+AEAD 350 cache: 69308 cycles
+AEAD 350 cache IOPs: 125752
+
+Size: 8192 bytes
+AEAD 350 cache: 137541 cycles
+AEAD 350 cache IOPs: 250872
+
+Size: 16384 bytes
+AEAD 350 cache: 274016 cycles
+AEAD 350 cache IOPs: 501112
+
+Size: 32768 bytes
+AEAD 350 cache: 547886 cycles
+AEAD 350 cache IOPs: 1001592
+
+Size: 65536 bytes
+AEAD 350 cache: 1094536 cycles
+AEAD 350 cache IOPs: 2002552
+
+Size: 131072 bytes
+AEAD 350 cache: 2189872 cycles
+AEAD 350 cache IOPs: 4004472
+
+Size: 262144 bytes
+AEAD 350 cache: 4374613 cycles
+AEAD 350 cache IOPs: 8008313
+
+Size: 524288 bytes
+AEAD 350 cache: 8800571 cycles
+AEAD 350 cache IOPs: 16015994
+
+Size: 1048576 bytes
+AEAD 350 cache: 17592550 cycles
+AEAD 350 cache IOPs: 32031357
+
+Size: 2097152 bytes
+AEAD 350 cache: 35234149 cycles
+AEAD 350 cache IOPs: 64062082
+
+Size: 4194304 bytes
+AEAD 350 cache: 70462682 cycles
+AEAD 350 cache IOPs: 128123532
+
+Size: 8388608 bytes
+AEAD 350 cache: 140831811 cycles
+AEAD 350 cache IOPs: 256246433
+
+Size: 16777216 bytes
+AEAD 350 cache: 281994357 cycles
+AEAD 350 cache IOPs: 512492235
+
+Size: 33554432 bytes
+AEAD 350 cache: 564084312 cycles
+AEAD 350 cache IOPs: 1024983839
+
+Size: 67108864 bytes
+AEAD 350 cache: 1111053789 cycles
+AEAD 350 cache IOPs: 2049967047

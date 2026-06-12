@@ -1,0 +1,704 @@
+optimization: aead1305best
+source: src/chacha_poly1305/Best.c
+benchmark mode: aead1305best
+assembly: ../Data/asm/aead1305best.s
+counted vector regex: ^(vpadd|vpsub|vpand|vpandn|vpor|vpxor|vpxord|vpxorq|vpsll|vpsrl|vpsra|vprol|vpror|vpshld|vpshrd|vpmul|vpmadd|vpclmul|vpternlog|vpshuf|vshuf|vperm|vpermi|vpermd|vpermq|vpunpck|vpack|vpalign|vpblend|vblend|vadd|vsub|vmul|vfmadd|vfmsub)
+counted scalar regex: ^(add|sub|adc|sbb|inc|dec|neg|imul|mul|mulx|xor|pxor|and|andn|or|not|shl|sal|shr|sar|rol|ror|rorx|rolx|shlx|shrx|sarx)
+excluded regex:       ^(v?mov|vmov|lea|prefetch|nop|ret|call|j[a-z]*|cmp|test|push|pop|endbr|vzeroupper|cltq|cdq|cqo)
+skip zero idioms:     1
+skip addr updates:    0
+
+STATIC ASSEMBLY SANITY COUNT
+This is not the final IOPS value; it just checks which counted operations exist in the .s file.
+
+STATIC count for size: 0 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 686
+	 executed_xmm_compute_instructions:    99
+	 executed_ymm_compute_instructions:    2716
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 2815
+	 executed_total_compute_instructions:  3501
+	 counted_scalar_iops:                  686
+	 counted_xmm_iops:                     428
+	 counted_ymm_iops:                     25316
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  25744
+	 counted_total_iops:                   26430
+	 parsed_counted_instruction_forms:      3501
+	 skipped_zero_idiom_executions:         71
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=320 iops=10240
+		 vpaddd             instr=702 iops=5488
+		 vpxorq             instr=671 iops=2684
+		 vpsrld             instr=320 iops=2560
+		 vpslld             instr=320 iops=2560
+		 vporq              instr=320 iops=1280
+		 vperm2i128         instr=31 iops=248
+		 addq               instr=229 iops=229
+		 vpunpckldq         instr=16 iops=128
+		 vpunpckhdq         instr=16 iops=128
+		 vpxord             instr=32 iops=128
+		 adcq               instr=124 iops=124
+		 imulq              instr=104 iops=104
+		 vprold             instr=24 iops=96
+		 shrq               instr=68 iops=68
+		 mulx               instr=65 iops=65
+		 andl               instr=65 iops=65
+		 vpunpcklqdq        instr=16 iops=64
+		 vpunpckhqdq        instr=16 iops=64
+		 vpshuflw           instr=8 iops=64
+
+
+DYNAMIC IOPS BY PLAINTEXT SIZE
+Computed by Intel SDE dynamic instruction mix.
+
+DYNAMIC count for size: 256 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 26470
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  26470
+	 counted_scalar_iops:                  26470
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   26470
+	 parsed_counted_instruction_forms:      50
+	 skipped_zero_idiom_executions:         1498
+	 top_counted_mnemonics_by_iops:
+		 and                instr=10218 iops=10218
+		 shr                instr=6830 iops=6830
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 xor                instr=1308 iops=1308
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 512 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 26470
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  26470
+	 counted_scalar_iops:                  26470
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   26470
+	 parsed_counted_instruction_forms:      50
+	 skipped_zero_idiom_executions:         1498
+	 top_counted_mnemonics_by_iops:
+		 and                instr=10218 iops=10218
+		 shr                instr=6830 iops=6830
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 xor                instr=1308 iops=1308
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 1024 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 26798
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  26798
+	 counted_scalar_iops:                  26798
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   26798
+	 parsed_counted_instruction_forms:      230
+	 skipped_zero_idiom_executions:         2138
+	 top_counted_mnemonics_by_iops:
+		 and                instr=10858 iops=10858
+		 shr                instr=6162 iops=6162
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 imul               instr=1024 iops=1024
+		 mul                instr=640 iops=640
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 2048 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 29742
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    10464
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 10464
+	 executed_total_compute_instructions:  40206
+	 counted_scalar_iops:                  29742
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     112576
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  112576
+	 counted_total_iops:                   142318
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         2778
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=1224 iops=39168
+		 vpxor              instr=2584 iops=20672
+		 vpaddd             instr=2576 iops=20608
+		 and                instr=11498 iops=11498
+		 vpsrld             instr=1232 iops=9856
+		 vpslld             instr=1232 iops=9856
+		 vpor               instr=1232 iops=9856
+		 shr                instr=6802 iops=6802
+		 shl                instr=5554 iops=5554
+		 imul               instr=2048 iops=2048
+		 sub                instr=2044 iops=2044
+		 mul                instr=1280 iops=1280
+		 vperm2i128         instr=128 iops=1024
+		 sar                instr=516 iops=516
+		 vpunpckldq         instr=64 iops=512
+		 vpunpckhdq         instr=64 iops=512
+		 vpunpcklqdq        instr=64 iops=256
+		 vpunpckhqdq        instr=64 iops=256
+
+DYNAMIC count for size: 4096 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 35630
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    20928
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 20928
+	 executed_total_compute_instructions:  56558
+	 counted_scalar_iops:                  35630
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     225152
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  225152
+	 counted_total_iops:                   260782
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         4058
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=2448 iops=78336
+		 vpxor              instr=5168 iops=41344
+		 vpaddd             instr=5152 iops=41216
+		 vpsrld             instr=2464 iops=19712
+		 vpslld             instr=2464 iops=19712
+		 vpor               instr=2464 iops=19712
+		 and                instr=12778 iops=12778
+		 shr                instr=8082 iops=8082
+		 shl                instr=5554 iops=5554
+		 imul               instr=4096 iops=4096
+		 mul                instr=2560 iops=2560
+		 vperm2i128         instr=256 iops=2048
+		 sub                instr=2044 iops=2044
+		 vpunpckldq         instr=128 iops=1024
+		 vpunpckhdq         instr=128 iops=1024
+		 sar                instr=516 iops=516
+		 vpunpcklqdq        instr=128 iops=512
+		 vpunpckhqdq        instr=128 iops=512
+
+DYNAMIC count for size: 8192 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 47406
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    41856
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 41856
+	 executed_total_compute_instructions:  89262
+	 counted_scalar_iops:                  47406
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     450304
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  450304
+	 counted_total_iops:                   497710
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         6618
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=4896 iops=156672
+		 vpxor              instr=10336 iops=82688
+		 vpaddd             instr=10304 iops=82432
+		 vpsrld             instr=4928 iops=39424
+		 vpslld             instr=4928 iops=39424
+		 vpor               instr=4928 iops=39424
+		 and                instr=15338 iops=15338
+		 shr                instr=10642 iops=10642
+		 imul               instr=8192 iops=8192
+		 shl                instr=5554 iops=5554
+		 mul                instr=5120 iops=5120
+		 vperm2i128         instr=512 iops=4096
+		 vpunpckldq         instr=256 iops=2048
+		 vpunpckhdq         instr=256 iops=2048
+		 sub                instr=2044 iops=2044
+		 vpunpcklqdq        instr=256 iops=1024
+		 vpunpckhqdq        instr=256 iops=1024
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 16384 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 70958
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    83712
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 83712
+	 executed_total_compute_instructions:  154670
+	 counted_scalar_iops:                  70958
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     900608
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  900608
+	 counted_total_iops:                   971566
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         11738
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=9792 iops=313344
+		 vpxor              instr=20672 iops=165376
+		 vpaddd             instr=20608 iops=164864
+		 vpsrld             instr=9856 iops=78848
+		 vpslld             instr=9856 iops=78848
+		 vpor               instr=9856 iops=78848
+		 and                instr=20458 iops=20458
+		 imul               instr=16384 iops=16384
+		 shr                instr=15762 iops=15762
+		 mul                instr=10240 iops=10240
+		 vperm2i128         instr=1024 iops=8192
+		 shl                instr=5554 iops=5554
+		 vpunpckldq         instr=512 iops=4096
+		 vpunpckhdq         instr=512 iops=4096
+		 vpunpcklqdq        instr=512 iops=2048
+		 vpunpckhqdq        instr=512 iops=2048
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 32768 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 118062
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    167424
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 167424
+	 executed_total_compute_instructions:  285486
+	 counted_scalar_iops:                  118062
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     1801216
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  1801216
+	 counted_total_iops:                   1919278
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         21978
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=19584 iops=626688
+		 vpxor              instr=41344 iops=330752
+		 vpaddd             instr=41216 iops=329728
+		 vpsrld             instr=19712 iops=157696
+		 vpslld             instr=19712 iops=157696
+		 vpor               instr=19712 iops=157696
+		 imul               instr=32768 iops=32768
+		 and                instr=30698 iops=30698
+		 shr                instr=26002 iops=26002
+		 mul                instr=20480 iops=20480
+		 vperm2i128         instr=2048 iops=16384
+		 vpunpckldq         instr=1024 iops=8192
+		 vpunpckhdq         instr=1024 iops=8192
+		 shl                instr=5554 iops=5554
+		 vpunpcklqdq        instr=1024 iops=4096
+		 vpunpckhqdq        instr=1024 iops=4096
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 65536 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 212270
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    334848
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 334848
+	 executed_total_compute_instructions:  547118
+	 counted_scalar_iops:                  212270
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     3602432
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  3602432
+	 counted_total_iops:                   3814702
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         42458
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=39168 iops=1253376
+		 vpxor              instr=82688 iops=661504
+		 vpaddd             instr=82432 iops=659456
+		 vpsrld             instr=39424 iops=315392
+		 vpslld             instr=39424 iops=315392
+		 vpor               instr=39424 iops=315392
+		 imul               instr=65536 iops=65536
+		 and                instr=51178 iops=51178
+		 shr                instr=46482 iops=46482
+		 mul                instr=40960 iops=40960
+		 vperm2i128         instr=4096 iops=32768
+		 vpunpckldq         instr=2048 iops=16384
+		 vpunpckhdq         instr=2048 iops=16384
+		 vpunpcklqdq        instr=2048 iops=8192
+		 vpunpckhqdq        instr=2048 iops=8192
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 131072 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 400686
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    669696
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 669696
+	 executed_total_compute_instructions:  1070382
+	 counted_scalar_iops:                  400686
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     7204864
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  7204864
+	 counted_total_iops:                   7605550
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         83418
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=78336 iops=2506752
+		 vpxor              instr=165376 iops=1323008
+		 vpaddd             instr=164864 iops=1318912
+		 vpsrld             instr=78848 iops=630784
+		 vpslld             instr=78848 iops=630784
+		 vpor               instr=78848 iops=630784
+		 imul               instr=131072 iops=131072
+		 and                instr=92138 iops=92138
+		 shr                instr=87442 iops=87442
+		 mul                instr=81920 iops=81920
+		 vperm2i128         instr=8192 iops=65536
+		 vpunpckldq         instr=4096 iops=32768
+		 vpunpckhdq         instr=4096 iops=32768
+		 vpunpcklqdq        instr=4096 iops=16384
+		 vpunpckhqdq        instr=4096 iops=16384
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 262144 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 777518
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    1339392
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 1339392
+	 executed_total_compute_instructions:  2116910
+	 counted_scalar_iops:                  777518
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     14409728
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  14409728
+	 counted_total_iops:                   15187246
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         165338
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=156672 iops=5013504
+		 vpxor              instr=330752 iops=2646016
+		 vpaddd             instr=329728 iops=2637824
+		 vpsrld             instr=157696 iops=1261568
+		 vpslld             instr=157696 iops=1261568
+		 vpor               instr=157696 iops=1261568
+		 imul               instr=262144 iops=262144
+		 and                instr=174058 iops=174058
+		 shr                instr=169362 iops=169362
+		 mul                instr=163840 iops=163840
+		 vperm2i128         instr=16384 iops=131072
+		 vpunpckldq         instr=8192 iops=65536
+		 vpunpckhdq         instr=8192 iops=65536
+		 vpunpcklqdq        instr=8192 iops=32768
+		 vpunpckhqdq        instr=8192 iops=32768
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 524288 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 1531182
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    2678784
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 2678784
+	 executed_total_compute_instructions:  4209966
+	 counted_scalar_iops:                  1531182
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     28819456
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  28819456
+	 counted_total_iops:                   30350638
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         329178
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=313344 iops=10027008
+		 vpxor              instr=661504 iops=5292032
+		 vpaddd             instr=659456 iops=5275648
+		 vpsrld             instr=315392 iops=2523136
+		 vpslld             instr=315392 iops=2523136
+		 vpor               instr=315392 iops=2523136
+		 imul               instr=524288 iops=524288
+		 and                instr=337898 iops=337898
+		 shr                instr=333202 iops=333202
+		 mul                instr=327680 iops=327680
+		 vperm2i128         instr=32768 iops=262144
+		 vpunpckldq         instr=16384 iops=131072
+		 vpunpckhdq         instr=16384 iops=131072
+		 vpunpcklqdq        instr=16384 iops=65536
+		 vpunpckhqdq        instr=16384 iops=65536
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 1048576 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 3038510
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    5357568
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 5357568
+	 executed_total_compute_instructions:  8396078
+	 counted_scalar_iops:                  3038510
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     57638912
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  57638912
+	 counted_total_iops:                   60677422
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         656858
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=626688 iops=20054016
+		 vpxor              instr=1323008 iops=10584064
+		 vpaddd             instr=1318912 iops=10551296
+		 vpsrld             instr=630784 iops=5046272
+		 vpslld             instr=630784 iops=5046272
+		 vpor               instr=630784 iops=5046272
+		 imul               instr=1048576 iops=1048576
+		 and                instr=665578 iops=665578
+		 shr                instr=660882 iops=660882
+		 mul                instr=655360 iops=655360
+		 vperm2i128         instr=65536 iops=524288
+		 vpunpckldq         instr=32768 iops=262144
+		 vpunpckhdq         instr=32768 iops=262144
+		 vpunpcklqdq        instr=32768 iops=131072
+		 vpunpckhqdq        instr=32768 iops=131072
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 2097152 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 6053166
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    10715136
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 10715136
+	 executed_total_compute_instructions:  16768302
+	 counted_scalar_iops:                  6053166
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     115277824
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  115277824
+	 counted_total_iops:                   121330990
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         1312218
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=1253376 iops=40108032
+		 vpxor              instr=2646016 iops=21168128
+		 vpaddd             instr=2637824 iops=21102592
+		 vpsrld             instr=1261568 iops=10092544
+		 vpslld             instr=1261568 iops=10092544
+		 vpor               instr=1261568 iops=10092544
+		 imul               instr=2097152 iops=2097152
+		 and                instr=1320938 iops=1320938
+		 shr                instr=1316242 iops=1316242
+		 mul                instr=1310720 iops=1310720
+		 vperm2i128         instr=131072 iops=1048576
+		 vpunpckldq         instr=65536 iops=524288
+		 vpunpckhdq         instr=65536 iops=524288
+		 vpunpcklqdq        instr=65536 iops=262144
+		 vpunpckhqdq        instr=65536 iops=262144
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 4194304 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 12082478
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    21430272
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 21430272
+	 executed_total_compute_instructions:  33512750
+	 counted_scalar_iops:                  12082478
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     230555648
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  230555648
+	 counted_total_iops:                   242638126
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         2622938
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=2506752 iops=80216064
+		 vpxor              instr=5292032 iops=42336256
+		 vpaddd             instr=5275648 iops=42205184
+		 vpsrld             instr=2523136 iops=20185088
+		 vpslld             instr=2523136 iops=20185088
+		 vpor               instr=2523136 iops=20185088
+		 imul               instr=4194304 iops=4194304
+		 and                instr=2631658 iops=2631658
+		 shr                instr=2626962 iops=2626962
+		 mul                instr=2621440 iops=2621440
+		 vperm2i128         instr=262144 iops=2097152
+		 vpunpckldq         instr=131072 iops=1048576
+		 vpunpckhdq         instr=131072 iops=1048576
+		 vpunpcklqdq        instr=131072 iops=524288
+		 vpunpckhqdq        instr=131072 iops=524288
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 8388608 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 24141102
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    42860544
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 42860544
+	 executed_total_compute_instructions:  67001646
+	 counted_scalar_iops:                  24141102
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     461111296
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  461111296
+	 counted_total_iops:                   485252398
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         5244378
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=5013504 iops=160432128
+		 vpxor              instr=10584064 iops=84672512
+		 vpaddd             instr=10551296 iops=84410368
+		 vpsrld             instr=5046272 iops=40370176
+		 vpslld             instr=5046272 iops=40370176
+		 vpor               instr=5046272 iops=40370176
+		 imul               instr=8388608 iops=8388608
+		 and                instr=5253098 iops=5253098
+		 shr                instr=5248402 iops=5248402
+		 mul                instr=5242880 iops=5242880
+		 vperm2i128         instr=524288 iops=4194304
+		 vpunpckldq         instr=262144 iops=2097152
+		 vpunpckhdq         instr=262144 iops=2097152
+		 vpunpcklqdq        instr=262144 iops=1048576
+		 vpunpckhqdq        instr=262144 iops=1048576
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 16777216 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 48258350
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    85721088
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 85721088
+	 executed_total_compute_instructions:  133979438
+	 counted_scalar_iops:                  48258350
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     922222592
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  922222592
+	 counted_total_iops:                   970480942
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         10487258
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=10027008 iops=320864256
+		 vpxor              instr=21168128 iops=169345024
+		 vpaddd             instr=21102592 iops=168820736
+		 vpsrld             instr=10092544 iops=80740352
+		 vpslld             instr=10092544 iops=80740352
+		 vpor               instr=10092544 iops=80740352
+		 imul               instr=16777216 iops=16777216
+		 and                instr=10495978 iops=10495978
+		 shr                instr=10491282 iops=10491282
+		 mul                instr=10485760 iops=10485760
+		 vperm2i128         instr=1048576 iops=8388608
+		 vpunpckldq         instr=524288 iops=4194304
+		 vpunpckhdq         instr=524288 iops=4194304
+		 vpunpcklqdq        instr=524288 iops=2097152
+		 vpunpckhqdq        instr=524288 iops=2097152
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 33554432 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 96492846
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    171442176
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 171442176
+	 executed_total_compute_instructions:  267935022
+	 counted_scalar_iops:                  96492846
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     1844445184
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  1844445184
+	 counted_total_iops:                   1940938030
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         20973018
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=20054016 iops=641728512
+		 vpxor              instr=42336256 iops=338690048
+		 vpaddd             instr=42205184 iops=337641472
+		 vpsrld             instr=20185088 iops=161480704
+		 vpslld             instr=20185088 iops=161480704
+		 vpor               instr=20185088 iops=161480704
+		 imul               instr=33554432 iops=33554432
+		 and                instr=20981738 iops=20981738
+		 shr                instr=20977042 iops=20977042
+		 mul                instr=20971520 iops=20971520
+		 vperm2i128         instr=2097152 iops=16777216
+		 vpunpckldq         instr=1048576 iops=8388608
+		 vpunpckhdq         instr=1048576 iops=8388608
+		 vpunpcklqdq        instr=1048576 iops=4194304
+		 vpunpckhqdq        instr=1048576 iops=4194304
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+
+DYNAMIC count for size: 67108864 bytes
+aead1305best:
+	 executed_scalar_compute_instructions: 192961838
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    342884352
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 342884352
+	 executed_total_compute_instructions:  535846190
+	 counted_scalar_iops:                  192961838
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     3688890368
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  3688890368
+	 counted_total_iops:                   3881852206
+	 parsed_counted_instruction_forms:      2846
+	 skipped_zero_idiom_executions:         41944538
+	 top_counted_mnemonics_by_iops:
+		 vpshufb            instr=40108032 iops=1283457024
+		 vpxor              instr=84672512 iops=677380096
+		 vpaddd             instr=84410368 iops=675282944
+		 vpsrld             instr=40370176 iops=322961408
+		 vpslld             instr=40370176 iops=322961408
+		 vpor               instr=40370176 iops=322961408
+		 imul               instr=67108864 iops=67108864
+		 and                instr=41953258 iops=41953258
+		 shr                instr=41948562 iops=41948562
+		 mul                instr=41943040 iops=41943040
+		 vperm2i128         instr=4194304 iops=33554432
+		 vpunpckldq         instr=2097152 iops=16777216
+		 vpunpckhdq         instr=2097152 iops=16777216
+		 vpunpcklqdq        instr=2097152 iops=8388608
+		 vpunpckhqdq        instr=2097152 iops=8388608
+		 shl                instr=5554 iops=5554
+		 sub                instr=2044 iops=2044
+		 sar                instr=516 iops=516
+

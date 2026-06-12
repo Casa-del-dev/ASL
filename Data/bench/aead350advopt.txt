@@ -1,0 +1,57 @@
+
+Size: 256 bytes
+AEAD 350 adv opt: 4289 cycles
+
+Size: 512 bytes
+AEAD 350 adv opt: 7864 cycles
+
+Size: 1024 bytes
+AEAD 350 adv opt: 15005 cycles
+
+Size: 2048 bytes
+AEAD 350 adv opt: 29306 cycles
+
+Size: 4096 bytes
+AEAD 350 adv opt: 57795 cycles
+
+Size: 8192 bytes
+AEAD 350 adv opt: 114892 cycles
+
+Size: 16384 bytes
+AEAD 350 adv opt: 228958 cycles
+
+Size: 32768 bytes
+AEAD 350 adv opt: 457619 cycles
+
+Size: 65536 bytes
+AEAD 350 adv opt: 914487 cycles
+
+Size: 131072 bytes
+AEAD 350 adv opt: 1828962 cycles
+
+Size: 262144 bytes
+AEAD 350 adv opt: 3656481 cycles
+
+Size: 524288 bytes
+AEAD 350 adv opt: 7316734 cycles
+
+Size: 1048576 bytes
+AEAD 350 adv opt: 14639521 cycles
+
+Size: 2097152 bytes
+AEAD 350 adv opt: 29293457 cycles
+
+Size: 4194304 bytes
+AEAD 350 adv opt: 58578153 cycles
+
+Size: 8388608 bytes
+AEAD 350 adv opt: 117165633 cycles
+
+Size: 16777216 bytes
+AEAD 350 adv opt: 234334043 cycles
+
+Size: 33554432 bytes
+AEAD 350 adv opt: 468382275 cycles
+
+Size: 67108864 bytes
+AEAD 350 adv opt: 936890151 cycles

@@ -1,0 +1,76 @@
+
+Size: 256 bytes
+AEAD 350 inlined: 5272 cycles
+AEAD 350 inlined IOPs: 13243
+
+Size: 512 bytes
+AEAD 350 inlined: 9623 cycles
+AEAD 350 inlined IOPs: 23887
+
+Size: 1024 bytes
+AEAD 350 inlined: 18316 cycles
+AEAD 350 inlined IOPs: 45175
+
+Size: 2048 bytes
+AEAD 350 inlined: 35687 cycles
+AEAD 350 inlined IOPs: 87751
+
+Size: 4096 bytes
+AEAD 350 inlined: 70453 cycles
+AEAD 350 inlined IOPs: 172903
+
+Size: 8192 bytes
+AEAD 350 inlined: 139877 cycles
+AEAD 350 inlined IOPs: 343207
+
+Size: 16384 bytes
+AEAD 350 inlined: 278677 cycles
+AEAD 350 inlined IOPs: 683815
+
+Size: 32768 bytes
+AEAD 350 inlined: 559884 cycles
+AEAD 350 inlined IOPs: 1365031
+
+Size: 65536 bytes
+AEAD 350 inlined: 1123405 cycles
+AEAD 350 inlined IOPs: 2727463
+
+Size: 131072 bytes
+AEAD 350 inlined: 2242161 cycles
+AEAD 350 inlined IOPs: 5452327
+
+Size: 262144 bytes
+AEAD 350 inlined: 4480263 cycles
+AEAD 350 inlined IOPs: 10902055
+
+Size: 524288 bytes
+AEAD 350 inlined: 9023488 cycles
+AEAD 350 inlined IOPs: 21801511
+
+Size: 1048576 bytes
+AEAD 350 inlined: 18255649 cycles
+AEAD 350 inlined IOPs: 43600423
+
+Size: 2097152 bytes
+AEAD 350 inlined: 36939817 cycles
+AEAD 350 inlined IOPs: 87198247
+
+Size: 4194304 bytes
+AEAD 350 inlined: 74091110 cycles
+AEAD 350 inlined IOPs: 174393895
+
+Size: 8388608 bytes
+AEAD 350 inlined: 148122034 cycles
+AEAD 350 inlined IOPs: 348785191
+
+Size: 16777216 bytes
+AEAD 350 inlined: 295905665 cycles
+AEAD 350 inlined IOPs: 697567783
+
+Size: 33554432 bytes
+AEAD 350 inlined: 628907589 cycles
+AEAD 350 inlined IOPs: 1395132967
+
+Size: 67108864 bytes
+AEAD 350 inlined: 1258000355 cycles
+AEAD 350 inlined IOPs: 2790263335

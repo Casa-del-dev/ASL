@@ -1,0 +1,190 @@
+
+Size: 256 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 4356
+	 instructions: 11000
+	 perf_ipc: 2.525253
+	 L1 loads: 126223
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 512 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 6975
+	 instructions: 19152
+	 perf_ipc: 2.745806
+	 L1 loads: 227423
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 1024 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 6648
+	 instructions: 17335
+	 perf_ipc: 2.607551
+	 L1 loads: 267323
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 2048 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 12200
+	 instructions: 31781
+	 perf_ipc: 2.605000
+	 L1 loads: 508523
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 4096 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 23310
+	 instructions: 60673
+	 perf_ipc: 2.602874
+	 L1 loads: 990925
+	 L1 miss pct: 0.000101
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 8192 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 45552
+	 instructions: 118457
+	 perf_ipc: 2.600479
+	 L1 loads: 1955726
+	 L1 miss pct: 0.000205
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 16384 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 90029
+	 instructions: 234025
+	 perf_ipc: 2.599440
+	 L1 loads: 3885328
+	 L1 miss pct: 0.000798
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 32768 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 178904
+	 instructions: 465161
+	 perf_ipc: 2.600059
+	 L1 loads: 7744533
+	 L1 miss pct: 0.013364
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 65536 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 356721
+	 instructions: 927433
+	 perf_ipc: 2.599883
+	 L1 loads: 15462942
+	 L1 miss pct: 0.013342
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 131072 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 713227
+	 instructions: 1851977
+	 perf_ipc: 2.596617
+	 L1 loads: 30899762
+	 L1 miss pct: 0.013320
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 262144 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 1424500
+	 instructions: 3701066
+	 perf_ipc: 2.598151
+	 L1 loads: 61773400
+	 L1 miss pct: 0.013307
+	 LLC loads: 1
+	 LLC miss pct: 0.000000
+
+Size: 524288 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 2865386
+	 instructions: 7399243
+	 perf_ipc: 2.582285
+	 L1 loads: 123520676
+	 L1 miss pct: 0.013297
+	 LLC loads: 107
+	 LLC miss pct: 0.000000
+
+Size: 1048576 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 5726043
+	 instructions: 14795596
+	 perf_ipc: 2.583913
+	 L1 loads: 247015226
+	 L1 miss pct: 0.013296
+	 LLC loads: 450
+	 LLC miss pct: 0.000000
+
+Size: 2097152 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 11457214
+	 instructions: 29588303
+	 perf_ipc: 2.582504
+	 L1 loads: 494004211
+	 L1 miss pct: 0.013284
+	 LLC loads: 889
+	 LLC miss pct: 1.462317
+
+Size: 4194304 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 23368349
+	 instructions: 59173715
+	 perf_ipc: 2.532216
+	 L1 loads: 987982303
+	 L1 miss pct: 0.013308
+	 LLC loads: 3083
+	 LLC miss pct: 23.905287
+
+Size: 8388608 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 47343296
+	 instructions: 118344541
+	 perf_ipc: 2.499711
+	 L1 loads: 1975938509
+	 L1 miss pct: 0.013306
+	 LLC loads: 7112
+	 LLC miss pct: 64.721597
+
+Size: 16777216 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 95206927
+	 instructions: 236686193
+	 perf_ipc: 2.486019
+	 L1 loads: 3951850923
+	 L1 miss pct: 0.013306
+	 LLC loads: 15436
+	 LLC miss pct: 85.941954
+
+Size: 33554432 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 190534312
+	 instructions: 473369502
+	 perf_ipc: 2.484432
+	 L1 loads: 7903675741
+	 L1 miss pct: 0.013306
+	 LLC loads: 31618
+	 LLC miss pct: 93.013473
+
+Size: 67108864 bytes
+AEAD 350 AVX512:
+	 perf_cycles: 382188171
+	 instructions: 946736108
+	 perf_ipc: 2.477147
+	 L1 loads: 15807325348
+	 L1 miss pct: 0.013305
+	 LLC loads: 63617
+	 LLC miss pct: 94.966754

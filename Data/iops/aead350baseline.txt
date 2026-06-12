@@ -1,0 +1,240 @@
+optimization: aead350baseline
+source: src/chacha_poly350/0_Baseline.c
+assembly: ../Data/asm/aead350baseline.s
+
+STATIC ASSEMBLY SANITY COUNT
+128-bit xmm compute instructions in .s: 0
+256-bit ymm compute instructions in .s: 0
+512-bit zmm compute instructions in .s: 0
+
+DYNAMIC VECTOR IOPS BY PLAINTEXT SIZE
+Computed by Intel SDE dynamic instruction mix.
+
+Size: 256 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 0
+	 executed_ymm_compute_instructions: 0
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 0
+	 counted_vector_iops: 0
+	 counted_xmm_iops: 0
+	 counted_ymm_iops: 0
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 0
+
+Size: 512 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 0
+	 executed_ymm_compute_instructions: 0
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 0
+	 counted_vector_iops: 0
+	 counted_xmm_iops: 0
+	 counted_ymm_iops: 0
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 0
+
+Size: 1024 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 0
+	 executed_ymm_compute_instructions: 0
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 0
+	 counted_vector_iops: 0
+	 counted_xmm_iops: 0
+	 counted_ymm_iops: 0
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 0
+
+Size: 2048 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 0
+	 executed_ymm_compute_instructions: 0
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 0
+	 counted_vector_iops: 0
+	 counted_xmm_iops: 0
+	 counted_ymm_iops: 0
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 0
+
+Size: 4096 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 0
+	 executed_ymm_compute_instructions: 0
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 0
+	 counted_vector_iops: 0
+	 counted_xmm_iops: 0
+	 counted_ymm_iops: 0
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 0
+
+Size: 8192 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 258
+	 executed_ymm_compute_instructions: 516
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 774
+	 counted_vector_iops: 4644
+	 counted_xmm_iops: 516
+	 counted_ymm_iops: 4128
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 6
+
+Size: 16384 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 514
+	 executed_ymm_compute_instructions: 1028
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 1542
+	 counted_vector_iops: 9252
+	 counted_xmm_iops: 1028
+	 counted_ymm_iops: 8224
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 6
+
+Size: 32768 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 1026
+	 executed_ymm_compute_instructions: 3076
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 4102
+	 counted_vector_iops: 26660
+	 counted_xmm_iops: 2052
+	 counted_ymm_iops: 24608
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 8
+
+Size: 65536 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 2050
+	 executed_ymm_compute_instructions: 8196
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 10246
+	 counted_vector_iops: 69668
+	 counted_xmm_iops: 4100
+	 counted_ymm_iops: 65568
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 131072 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 4098
+	 executed_ymm_compute_instructions: 16388
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 20486
+	 counted_vector_iops: 139300
+	 counted_xmm_iops: 8196
+	 counted_ymm_iops: 131104
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 262144 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 8194
+	 executed_ymm_compute_instructions: 32772
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 40966
+	 counted_vector_iops: 278564
+	 counted_xmm_iops: 16388
+	 counted_ymm_iops: 262176
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 524288 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 16386
+	 executed_ymm_compute_instructions: 65540
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 81926
+	 counted_vector_iops: 557092
+	 counted_xmm_iops: 32772
+	 counted_ymm_iops: 524320
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 1048576 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 32770
+	 executed_ymm_compute_instructions: 131076
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 163846
+	 counted_vector_iops: 1114148
+	 counted_xmm_iops: 65540
+	 counted_ymm_iops: 1048608
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 2097152 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 65538
+	 executed_ymm_compute_instructions: 262148
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 327686
+	 counted_vector_iops: 2228260
+	 counted_xmm_iops: 131076
+	 counted_ymm_iops: 2097184
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 4194304 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 131074
+	 executed_ymm_compute_instructions: 524292
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 655366
+	 counted_vector_iops: 4456484
+	 counted_xmm_iops: 262148
+	 counted_ymm_iops: 4194336
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 8388608 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 262146
+	 executed_ymm_compute_instructions: 1048580
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 1310726
+	 counted_vector_iops: 8912932
+	 counted_xmm_iops: 524292
+	 counted_ymm_iops: 8388640
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 16777216 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 524290
+	 executed_ymm_compute_instructions: 2097156
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 2621446
+	 counted_vector_iops: 17825828
+	 counted_xmm_iops: 1048580
+	 counted_ymm_iops: 16777248
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 33554432 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 1048578
+	 executed_ymm_compute_instructions: 4194308
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 5242886
+	 counted_vector_iops: 35651620
+	 counted_xmm_iops: 2097156
+	 counted_ymm_iops: 33554464
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+
+Size: 67108864 bytes
+aead350baseline:
+	 executed_xmm_compute_instructions: 2097154
+	 executed_ymm_compute_instructions: 8388612
+	 executed_zmm_compute_instructions: 0
+	 executed_vector_compute_instructions: 10485766
+	 counted_vector_iops: 71303204
+	 counted_xmm_iops: 4194308
+	 counted_ymm_iops: 67108896
+	 counted_zmm_iops: 0
+	 parsed_compute_mix_lines: 10
+

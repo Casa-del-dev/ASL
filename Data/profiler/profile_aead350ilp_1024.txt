@@ -1,0 +1,16 @@
+
+Profile: AEAD 350 ilp
+Total:   0.484 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.003        0.000        0.031        0.200    0.67%
+2 one-time MAC key                  0.014        0.100        0.138        0.200    2.98%
+3 encrypt plaintext                 0.195        1.900        1.951        2.300   42.18%
+4 compute Poly350 tag               0.231        2.200        2.307        3.500   49.88%
+5 other overhead                    0.020        0.100        0.198        0.500    4.28%
+
+Function:       AEAD 350 ilp
+Profile style:  internal phases
+Plaintext size: 1024 bytes
+Measured runs:  100

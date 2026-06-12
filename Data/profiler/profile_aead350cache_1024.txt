@@ -1,0 +1,16 @@
+
+Profile: AEAD 350 cache
+Total:   0.483 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.004        0.000        0.038        0.200    0.82%
+2 one-time MAC key                  0.014        0.100        0.138        0.300    2.98%
+3 encrypt plaintext                 0.195        1.900        1.945        2.100   42.01%
+4 compute Poly350 tag               0.229        2.200        2.289        3.400   49.44%
+5 other overhead                    0.022        0.100        0.220        0.900    4.75%
+
+Function:       AEAD 350 cache
+Profile style:  internal phases
+Plaintext size: 1024 bytes
+Measured runs:  100

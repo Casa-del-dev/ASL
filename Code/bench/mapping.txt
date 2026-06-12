@@ -1,0 +1,22 @@
+aead1305baseline src/chacha_poly1305/0_Baseline.c
+aead1305inlined src/chacha_poly1305/1_Inlined.c
+aead1305basicopt src/chacha_poly1305/2_Basic_opt.c
+aead1305aliasing src/chacha_poly1305/3_Aliasing.c
+aead1305advancedopt src/chacha_poly1305/4_Advanced_opt.c
+aead1305ctxopt src/chacha_poly1305/5_Ctx_opt.c
+aead1305mixed src/chacha_poly1305/6_Mixed.c
+aead1305chunked src/chacha_poly1305/7_Chunked.c
+aead1305optintrinsics src/chacha_poly1305/8_Intrinsics.c
+aead1305intrinsics src/chacha_poly1305/Intrinsics.c
+aead13054blocks src/chacha_poly1305/9_FourBlock.c
+aead1305best src/chacha_poly1305/Best.c
+aead1305openssl src/chacha_poly1305/OpenSSL.c
+
+aead350baseline src/chacha_poly350/0_Baseline.c
+aead350inlined src/chacha_poly350/1_Inlined.c
+aead350cache src/chacha_poly350/2_Cache.c
+aead350precompute src/chacha_poly350/3_Precompute.c
+aead350aliasing src/chacha_poly350/4_Aliasing.c
+aead350unroll src/chacha_poly350/5_Unroll.c
+aead350intrinsics src/chacha_poly350/6_Intrinsics.c
+aead350ilp src/chacha_poly350/7_ILP.c

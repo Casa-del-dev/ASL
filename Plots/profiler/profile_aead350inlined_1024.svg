@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect x="0.0" y="0.0" width="1600.0" height="900.0" rx="0.0" fill="#FFFFFF"/>
+<text x="96.0" y="92.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="52" fill="#101828" font-weight="700" text-anchor="start">CHACHA20 AEAD 350 inlined</text>
+<rect x="96.0" y="126.0" width="570.0" height="104.0" rx="8.0" fill="#FFFFFF" stroke="#EAECF0" stroke-width="1"/>
+<text x="124.0" y="166.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" fill="#101828" font-weight="700" text-anchor="start">total function call</text>
+<text x="124.0" y="198.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#667085" font-weight="600" text-anchor="start">min 4.300 | mean 4.654 | max 6.800 us</text>
+<text x="96.0" y="344.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">1.</text>
+<text x="138.0" y="344.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">key setup</text>
+<text x="138.0" y="368.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#667085" font-weight="600" text-anchor="start">min 0.000 | mean 0.062 | max 0.200 us</text>
+<rect x="526.0" y="325.0" width="808.0" height="34.0" rx="6.0" fill="#F2F4F7"/>
+<rect x="526.0" y="325.0" width="10.7" height="34.0" rx="6.0" fill="#2457C5"/>
+<text x="1358.0" y="348.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#101828" font-weight="700" text-anchor="start">1.3%</text>
+<text x="96.0" y="426.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">2.</text>
+<text x="138.0" y="426.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">one-time MAC key</text>
+<text x="138.0" y="450.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#667085" font-weight="600" text-anchor="start">min 0.100 | mean 0.138 | max 0.200 us</text>
+<rect x="526.0" y="407.0" width="808.0" height="34.0" rx="6.0" fill="#F2F4F7"/>
+<rect x="526.0" y="407.0" width="24.0" height="34.0" rx="6.0" fill="#17A398"/>
+<text x="1358.0" y="430.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#101828" font-weight="700" text-anchor="start">3.0%</text>
+<text x="96.0" y="508.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">3.</text>
+<text x="138.0" y="508.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">encrypt plaintext</text>
+<text x="138.0" y="532.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#667085" font-weight="600" text-anchor="start">min 1.900 | mean 1.905 | max 2.200 us</text>
+<rect x="526.0" y="489.0" width="808.0" height="34.0" rx="6.0" fill="#F2F4F7"/>
+<rect x="526.0" y="489.0" width="330.7" height="34.0" rx="6.0" fill="#F28C28"/>
+<text x="1358.0" y="512.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#101828" font-weight="700" text-anchor="start">40.9%</text>
+<text x="96.0" y="590.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">4.</text>
+<text x="138.0" y="590.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">compute Poly350 tag</text>
+<text x="138.0" y="614.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#667085" font-weight="600" text-anchor="start">min 2.200 | mean 2.311 | max 3.500 us</text>
+<rect x="526.0" y="571.0" width="808.0" height="34.0" rx="6.0" fill="#F2F4F7"/>
+<rect x="526.0" y="571.0" width="401.3" height="34.0" rx="6.0" fill="#7A4FB3"/>
+<text x="1358.0" y="594.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#101828" font-weight="700" text-anchor="start">49.7%</text>
+<text x="96.0" y="672.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">5.</text>
+<text x="138.0" y="672.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" fill="#101828" font-weight="700" text-anchor="start">other overhead</text>
+<text x="138.0" y="696.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#667085" font-weight="600" text-anchor="start">min 0.100 | mean 0.238 | max 0.700 us</text>
+<rect x="526.0" y="653.0" width="808.0" height="34.0" rx="6.0" fill="#F2F4F7"/>
+<rect x="526.0" y="653.0" width="41.3" height="34.0" rx="6.0" fill="#C84557"/>
+<text x="1358.0" y="676.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" fill="#101828" font-weight="700" text-anchor="start">5.1%</text>
+<text x="1504.0" y="866.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#98A2B3" font-weight="500" text-anchor="end">Plaintext size: 1024 bytes</text>
+</svg>

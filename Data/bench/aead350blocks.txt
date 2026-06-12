@@ -1,0 +1,57 @@
+
+Size: 256 bytes
+AEAD 350 blocks: 3409 cycles
+
+Size: 512 bytes
+AEAD 350 blocks: 3658 cycles
+
+Size: 1024 bytes
+AEAD 350 blocks: 6344 cycles
+
+Size: 2048 bytes
+AEAD 350 blocks: 11702 cycles
+
+Size: 4096 bytes
+AEAD 350 blocks: 22431 cycles
+
+Size: 8192 bytes
+AEAD 350 blocks: 43908 cycles
+
+Size: 16384 bytes
+AEAD 350 blocks: 86811 cycles
+
+Size: 32768 bytes
+AEAD 350 blocks: 172723 cycles
+
+Size: 65536 bytes
+AEAD 350 blocks: 344383 cycles
+
+Size: 131072 bytes
+AEAD 350 blocks: 687677 cycles
+
+Size: 262144 bytes
+AEAD 350 blocks: 1374326 cycles
+
+Size: 524288 bytes
+AEAD 350 blocks: 2754432 cycles
+
+Size: 1048576 bytes
+AEAD 350 blocks: 5527517 cycles
+
+Size: 2097152 bytes
+AEAD 350 blocks: 11055741 cycles
+
+Size: 4194304 bytes
+AEAD 350 blocks: 22153035 cycles
+
+Size: 8388608 bytes
+AEAD 350 blocks: 44413297 cycles
+
+Size: 16777216 bytes
+AEAD 350 blocks: 88980734 cycles
+
+Size: 33554432 bytes
+AEAD 350 blocks: 178091664 cycles
+
+Size: 67108864 bytes
+AEAD 350 blocks: 356239134 cycles

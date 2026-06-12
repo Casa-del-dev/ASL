@@ -1,0 +1,16 @@
+
+Profile: AEAD 1305 4blocks
+Total:   0.315 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.003        0.000        0.030        0.200    1.03%
+2 one-time MAC key                  0.014        0.100        0.141        0.200    4.84%
+3 encrypt plaintext                 0.191        1.900        1.908        2.000   65.54%
+4 compute Poly1305 tag              0.064        0.500        0.643        7.000   22.09%
+5 other overhead                    0.019        0.100        0.189        0.600    6.49%
+
+Function:       AEAD 1305 4blocks
+Profile style:  internal phases
+Plaintext size: 1024 bytes
+Measured runs:  100

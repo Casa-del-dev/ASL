@@ -1,0 +1,13 @@
+
+Profile: AEAD 350 AVX512
+Total:   0.319 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+function call                       0.315        2.782        3.148       13.531  100.00%
+
+Function:       AEAD 350 AVX512
+Profile style:  whole function
+Plaintext size: 1024 bytes
+Measured runs:  100
+Average call:   3.148 us

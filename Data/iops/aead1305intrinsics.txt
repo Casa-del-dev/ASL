@@ -1,0 +1,563 @@
+optimization: aead1305intrinsics
+source: src/chacha_poly1305/Intrinsics.c
+assembly: ../Data/asm/aead1305intrinsics.s
+counted vector regex: ^(vpadd|vpsub|vpand|vpandn|vpor|vpxor|vpxord|vpxorq|vpsll|vpsrl|vpsra|vprol|vpror|vpshld|vpshrd|vpmul|vpmadd|vpclmul|vpternlog|vpshuf|vshuf|vperm|vpermi|vpermd|vpermq|vpunpck|vpack|vpalign|vpblend|vblend|vadd|vsub|vmul|vfmadd|vfmsub)
+counted scalar regex: ^(add|sub|adc|sbb|inc|dec|neg|imul|mul|xor|pxor|and|andn|or|not|shl|sal|shr|sar|rol|ror)
+excluded regex:       ^(v?mov|vmov|lea|prefetch|nop|ret|call|j[a-z]*|cmp|test|push|pop|endbr|vzeroupper|cltq|cdq|cqo)
+skip zero idioms:     1
+
+STATIC ASSEMBLY SANITY COUNT
+This is not the final IOPS value; it just checks which counted operations exist in the .s file.
+
+STATIC count for size: 0 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 321
+	 executed_xmm_compute_instructions:    104
+	 executed_ymm_compute_instructions:    2
+	 executed_zmm_compute_instructions:    1
+	 executed_vector_compute_instructions: 107
+	 executed_total_compute_instructions:  428
+	 counted_scalar_iops:                  321
+	 counted_xmm_iops:                     414
+	 counted_ymm_iops:                     12
+	 counted_zmm_iops:                     16
+	 counted_vector_iops:                  442
+	 counted_total_iops:                   763
+	 parsed_counted_instruction_forms:      428
+	 skipped_zero_idiom_executions:         18
+	 top_counted_mnemonics_by_iops:
+		 vpaddd             instr=34 iops=152
+		 vpxord             instr=32 iops=128
+		 vprold             instr=24 iops=96
+		 xorl               instr=80 iops=80
+		 addl               instr=77 iops=77
+		 rorx               instr=64 iops=64
+		 vpshuflw           instr=8 iops=32
+		 addq               instr=27 iops=27
+		 vpshufd            instr=6 iops=24
+		 adcq               instr=12 iops=12
+		 andl               instr=9 iops=9
+		 andq               instr=8 iops=8
+		 shrq               instr=8 iops=8
+		 imulq              instr=8 iops=8
+		 xorb               instr=8 iops=8
+		 vpxorq             instr=2 iops=6
+		 subl               instr=5 iops=5
+		 mulx               instr=4 iops=4
+		 vpxor              instr=1 iops=4
+		 orq                instr=3 iops=3
+
+
+DYNAMIC IOPS BY PLAINTEXT SIZE
+Computed by Intel SDE dynamic instruction mix.
+
+DYNAMIC count for size: 256 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 26864
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  26864
+	 counted_scalar_iops:                  26864
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   26864
+	 parsed_counted_instruction_forms:      114
+	 skipped_zero_idiom_executions:         2080
+	 top_counted_mnemonics_by_iops:
+		 and                instr=10126 iops=10126
+		 shl                instr=5498 iops=5498
+		 shr                instr=5478 iops=5478
+		 sub                instr=2694 iops=2694
+		 xor                instr=2560 iops=2560
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 512 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 30338
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  30338
+	 counted_scalar_iops:                  30338
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   30338
+	 parsed_counted_instruction_forms:      154
+	 skipped_zero_idiom_executions:         1758
+	 top_counted_mnemonics_by_iops:
+		 and                instr=10466 iops=10466
+		 shr                instr=5818 iops=5818
+		 shl                instr=5566 iops=5566
+		 xor                instr=5120 iops=5120
+		 sub                instr=2180 iops=2180
+		 imul               instr=544 iops=544
+		 sar                instr=508 iops=508
+		 shld               instr=68 iops=68
+		 mul                instr=68 iops=68
+
+DYNAMIC count for size: 1024 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 36962
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  36962
+	 counted_scalar_iops:                  36962
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   36962
+	 parsed_counted_instruction_forms:      154
+	 skipped_zero_idiom_executions:         2014
+	 top_counted_mnemonics_by_iops:
+		 and                instr=10786 iops=10786
+		 xor                instr=10240 iops=10240
+		 shr                instr=6138 iops=6138
+		 shl                instr=5630 iops=5630
+		 sub                instr=2340 iops=2340
+		 imul               instr=1056 iops=1056
+		 sar                instr=508 iops=508
+		 shld               instr=132 iops=132
+		 mul                instr=132 iops=132
+
+DYNAMIC count for size: 2048 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 50210
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  50210
+	 counted_scalar_iops:                  50210
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   50210
+	 parsed_counted_instruction_forms:      154
+	 skipped_zero_idiom_executions:         2526
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=20480 iops=20480
+		 and                instr=11426 iops=11426
+		 shr                instr=6778 iops=6778
+		 shl                instr=5758 iops=5758
+		 sub                instr=2660 iops=2660
+		 imul               instr=2080 iops=2080
+		 sar                instr=508 iops=508
+		 shld               instr=260 iops=260
+		 mul                instr=260 iops=260
+
+DYNAMIC count for size: 4096 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 78882
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  78882
+	 counted_scalar_iops:                  78882
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   78882
+	 parsed_counted_instruction_forms:      188
+	 skipped_zero_idiom_executions:         3550
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=43008 iops=43008
+		 and                instr=12706 iops=12706
+		 shr                instr=8186 iops=8186
+		 shl                instr=6014 iops=6014
+		 imul               instr=4128 iops=4128
+		 sub                instr=3300 iops=3300
+		 shld               instr=516 iops=516
+		 mul                instr=516 iops=516
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 8192 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 134050
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  134050
+	 counted_scalar_iops:                  134050
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   134050
+	 parsed_counted_instruction_forms:      188
+	 skipped_zero_idiom_executions:         5598
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=86016 iops=86016
+		 and                instr=15266 iops=15266
+		 shr                instr=10874 iops=10874
+		 imul               instr=8224 iops=8224
+		 shl                instr=6526 iops=6526
+		 sub                instr=4580 iops=4580
+		 shld               instr=1028 iops=1028
+		 mul                instr=1028 iops=1028
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 16384 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 242254
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  242254
+	 counted_scalar_iops:                  242254
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   242254
+	 parsed_counted_instruction_forms:      184
+	 skipped_zero_idiom_executions:         9694
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=172032 iops=172032
+		 and                instr=18254 iops=18254
+		 imul               instr=16416 iops=16416
+		 shr                instr=16250 iops=16250
+		 shl                instr=7550 iops=7550
+		 sub                instr=7140 iops=7140
+		 shld               instr=2052 iops=2052
+		 mul                instr=2052 iops=2052
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 32768 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 465058
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  465058
+	 counted_scalar_iops:                  465058
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   465058
+	 parsed_counted_instruction_forms:      188
+	 skipped_zero_idiom_executions:         17886
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=344064 iops=344064
+		 imul               instr=32800 iops=32800
+		 and                instr=30626 iops=30626
+		 shr                instr=27002 iops=27002
+		 sub                instr=12260 iops=12260
+		 shl                instr=9598 iops=9598
+		 shld               instr=4100 iops=4100
+		 mul                instr=4100 iops=4100
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 65536 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 905166
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  905166
+	 counted_scalar_iops:                  905166
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   905166
+	 parsed_counted_instruction_forms:      188
+	 skipped_zero_idiom_executions:         34270
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=688128 iops=688128
+		 imul               instr=65568 iops=65568
+		 and                instr=48974 iops=48974
+		 shr                instr=48506 iops=48506
+		 sub                instr=23396 iops=23396
+		 shl                instr=13694 iops=13694
+		 shld               instr=8196 iops=8196
+		 mul                instr=8196 iops=8196
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 131072 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 1788878
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  1788878
+	 counted_scalar_iops:                  1788878
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   1788878
+	 parsed_counted_instruction_forms:      188
+	 skipped_zero_idiom_executions:         67038
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=1376256 iops=1376256
+		 imul               instr=131104 iops=131104
+		 shr                instr=91514 iops=91514
+		 and                instr=89934 iops=89934
+		 sub                instr=44900 iops=44900
+		 shl                instr=21886 iops=21886
+		 shld               instr=16388 iops=16388
+		 mul                instr=16388 iops=16388
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 262144 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 3558434
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  3558434
+	 counted_scalar_iops:                  3558434
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   3558434
+	 parsed_counted_instruction_forms:      192
+	 skipped_zero_idiom_executions:         132574
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=2752512 iops=2752512
+		 imul               instr=262176 iops=262176
+		 shr                instr=177530 iops=177530
+		 and                instr=173986 iops=173986
+		 sub                instr=87908 iops=87908
+		 shl                instr=38270 iops=38270
+		 shld               instr=32772 iops=32772
+		 mul                instr=32772 iops=32772
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 524288 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 7089186
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  7089186
+	 counted_scalar_iops:                  7089186
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   7089186
+	 parsed_counted_instruction_forms:      192
+	 skipped_zero_idiom_executions:         263646
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=5505024 iops=5505024
+		 imul               instr=524320 iops=524320
+		 shr                instr=349562 iops=349562
+		 and                instr=337826 iops=337826
+		 sub                instr=169828 iops=169828
+		 shl                instr=71038 iops=71038
+		 shld               instr=65540 iops=65540
+		 mul                instr=65540 iops=65540
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 1048576 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 14154786
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  14154786
+	 counted_scalar_iops:                  14154786
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   14154786
+	 parsed_counted_instruction_forms:      192
+	 skipped_zero_idiom_executions:         525790
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=11010048 iops=11010048
+		 imul               instr=1048608 iops=1048608
+		 shr                instr=693626 iops=693626
+		 and                instr=665506 iops=665506
+		 sub                instr=337764 iops=337764
+		 shl                instr=136574 iops=136574
+		 shld               instr=131076 iops=131076
+		 mul                instr=131076 iops=131076
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 2097152 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 28285986
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  28285986
+	 counted_scalar_iops:                  28285986
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   28285986
+	 parsed_counted_instruction_forms:      192
+	 skipped_zero_idiom_executions:         1050078
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=22020096 iops=22020096
+		 imul               instr=2097184 iops=2097184
+		 shr                instr=1381754 iops=1381754
+		 and                instr=1320866 iops=1320866
+		 sub                instr=673636 iops=673636
+		 shl                instr=267646 iops=267646
+		 shld               instr=262148 iops=262148
+		 mul                instr=262148 iops=262148
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 4194304 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 56548386
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  56548386
+	 counted_scalar_iops:                  56548386
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   56548386
+	 parsed_counted_instruction_forms:      192
+	 skipped_zero_idiom_executions:         2098654
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=44040192 iops=44040192
+		 imul               instr=4194336 iops=4194336
+		 shr                instr=2758010 iops=2758010
+		 and                instr=2631586 iops=2631586
+		 sub                instr=1345380 iops=1345380
+		 shl                instr=529790 iops=529790
+		 shld               instr=524292 iops=524292
+		 mul                instr=524292 iops=524292
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 8388608 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 113073186
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  113073186
+	 counted_scalar_iops:                  113073186
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   113073186
+	 parsed_counted_instruction_forms:      192
+	 skipped_zero_idiom_executions:         4195806
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=88080384 iops=88080384
+		 imul               instr=8388640 iops=8388640
+		 shr                instr=5510522 iops=5510522
+		 and                instr=5253026 iops=5253026
+		 sub                instr=2688868 iops=2688868
+		 shl                instr=1054078 iops=1054078
+		 shld               instr=1048580 iops=1048580
+		 mul                instr=1048580 iops=1048580
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 16777216 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 226120654
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  226120654
+	 counted_scalar_iops:                  226120654
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   226120654
+	 parsed_counted_instruction_forms:      188
+	 skipped_zero_idiom_executions:         8390110
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=176160768 iops=176160768
+		 imul               instr=16777248 iops=16777248
+		 shr                instr=11015546 iops=11015546
+		 and                instr=10493774 iops=10493774
+		 sub                instr=5375844 iops=5375844
+		 shl                instr=2102654 iops=2102654
+		 shld               instr=2097156 iops=2097156
+		 mul                instr=2097156 iops=2097156
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 33554432 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 452219854
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  452219854
+	 counted_scalar_iops:                  452219854
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   452219854
+	 parsed_counted_instruction_forms:      188
+	 skipped_zero_idiom_executions:         16778718
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=352321536 iops=352321536
+		 imul               instr=33554464 iops=33554464
+		 shr                instr=22025594 iops=22025594
+		 and                instr=20979534 iops=20979534
+		 sub                instr=10749796 iops=10749796
+		 shl                instr=4199806 iops=4199806
+		 shld               instr=4194308 iops=4194308
+		 mul                instr=4194308 iops=4194308
+		 sar                instr=508 iops=508
+
+DYNAMIC count for size: 67108864 bytes
+aead1305intrinsics:
+	 executed_scalar_compute_instructions: 904417746
+	 executed_xmm_compute_instructions:    0
+	 executed_ymm_compute_instructions:    0
+	 executed_zmm_compute_instructions:    0
+	 executed_vector_compute_instructions: 0
+	 executed_total_compute_instructions:  904417746
+	 counted_scalar_iops:                  904417746
+	 counted_xmm_iops:                     0
+	 counted_ymm_iops:                     0
+	 counted_zmm_iops:                     0
+	 counted_vector_iops:                  0
+	 counted_total_iops:                   904417746
+	 parsed_counted_instruction_forms:      186
+	 skipped_zero_idiom_executions:         33555934
+	 top_counted_mnemonics_by_iops:
+		 xor                instr=704643072 iops=704643072
+		 imul               instr=67108896 iops=67108896
+		 shr                instr=44045690 iops=44045690
+		 and                instr=41950546 iops=41950546
+		 sub                instr=21497700 iops=21497700
+		 shl                instr=8394110 iops=8394110
+		 shld               instr=8388612 iops=8388612
+		 mul                instr=8388612 iops=8388612
+		 sar                instr=508 iops=508
+

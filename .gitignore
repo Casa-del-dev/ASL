@@ -1,0 +1,8 @@
+Code/build/
+Code/build-*/
+.vscode/
+program.exe
+Code/NUL
+build/
+mylittlenotebook.txt
+.venv/

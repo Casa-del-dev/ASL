@@ -1,0 +1,16 @@
+
+Profile: AEAD 1305 opt intrinsics
+Total:   0.329 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.004        0.000        0.035        0.200    1.14%
+2 one-time MAC key                  0.014        0.100        0.142        0.300    4.63%
+3 encrypt plaintext                 0.195        1.900        1.954        2.200   63.75%
+4 compute Poly1305 tag              0.059        0.500        0.588        2.800   19.18%
+5 other overhead                    0.035        0.100        0.346       13.900   11.29%
+
+Function:       AEAD 1305 opt intrinsics
+Profile style:  internal phases
+Plaintext size: 1024 bytes
+Measured runs:  100

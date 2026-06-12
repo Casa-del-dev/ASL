@@ -1,0 +1,16 @@
+
+Profile: AEAD 350 aliasing
+Total:   0.571 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.004        0.000        0.035        0.200    0.64%
+2 one-time MAC key                  0.013        0.100        0.134        0.200    2.43%
+3 encrypt plaintext                 0.195        1.900        1.950        2.100   35.43%
+4 compute Poly350 tag               0.317        2.200        3.171       90.400   57.61%
+5 other overhead                    0.021        0.100        0.214        0.700    3.89%
+
+Function:       AEAD 350 aliasing
+Profile style:  internal phases
+Plaintext size: 1024 bytes
+Measured runs:  100

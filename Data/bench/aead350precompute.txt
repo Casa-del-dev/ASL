@@ -1,0 +1,76 @@
+
+Size: 256 bytes
+AEAD 350 precompute: 5126 cycles
+AEAD 350 precompute IOPs: 8456
+
+Size: 512 bytes
+AEAD 350 precompute: 9383 cycles
+AEAD 350 precompute IOPs: 16280
+
+Size: 1024 bytes
+AEAD 350 precompute: 17873 cycles
+AEAD 350 precompute IOPs: 31928
+
+Size: 2048 bytes
+AEAD 350 precompute: 34836 cycles
+AEAD 350 precompute IOPs: 63224
+
+Size: 4096 bytes
+AEAD 350 precompute: 68809 cycles
+AEAD 350 precompute IOPs: 125816
+
+Size: 8192 bytes
+AEAD 350 precompute: 136694 cycles
+AEAD 350 precompute IOPs: 251000
+
+Size: 16384 bytes
+AEAD 350 precompute: 272420 cycles
+AEAD 350 precompute IOPs: 501368
+
+Size: 32768 bytes
+AEAD 350 precompute: 544284 cycles
+AEAD 350 precompute IOPs: 1002104
+
+Size: 65536 bytes
+AEAD 350 precompute: 1087830 cycles
+AEAD 350 precompute IOPs: 2003576
+
+Size: 131072 bytes
+AEAD 350 precompute: 2175445 cycles
+AEAD 350 precompute IOPs: 4006520
+
+Size: 262144 bytes
+AEAD 350 precompute: 4352349 cycles
+AEAD 350 precompute IOPs: 8012408
+
+Size: 524288 bytes
+AEAD 350 precompute: 8701516 cycles
+AEAD 350 precompute IOPs: 16024184
+
+Size: 1048576 bytes
+AEAD 350 precompute: 17418621 cycles
+AEAD 350 precompute IOPs: 32047736
+
+Size: 2097152 bytes
+AEAD 350 precompute: 34863520 cycles
+AEAD 350 precompute IOPs: 64094840
+
+Size: 4194304 bytes
+AEAD 350 precompute: 69909732 cycles
+AEAD 350 precompute IOPs: 128189048
+
+Size: 8388608 bytes
+AEAD 350 precompute: 140239527 cycles
+AEAD 350 precompute IOPs: 256377464
+
+Size: 16777216 bytes
+AEAD 350 precompute: 280754115 cycles
+AEAD 350 precompute IOPs: 512754296
+
+Size: 33554432 bytes
+AEAD 350 precompute: 561428346 cycles
+AEAD 350 precompute IOPs: 1025507960
+
+Size: 67108864 bytes
+AEAD 350 precompute: 1123225920 cycles
+AEAD 350 precompute IOPs: 2051015288

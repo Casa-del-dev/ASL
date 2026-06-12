@@ -1,0 +1,76 @@
+
+Size: 256 bytes
+AEAD 350 ilp: 3658 cycles
+AEAD 350 ilp IOPs: 9456
+
+Size: 512 bytes
+AEAD 350 ilp: 3740 cycles
+AEAD 350 ilp IOPs: 18286
+
+Size: 1024 bytes
+AEAD 350 ilp: 6484 cycles
+AEAD 350 ilp IOPs: 35946
+
+Size: 2048 bytes
+AEAD 350 ilp: 11958 cycles
+AEAD 350 ilp IOPs: 71266
+
+Size: 4096 bytes
+AEAD 350 ilp: 22905 cycles
+AEAD 350 ilp IOPs: 141906
+
+Size: 8192 bytes
+AEAD 350 ilp: 44841 cycles
+AEAD 350 ilp IOPs: 283186
+
+Size: 16384 bytes
+AEAD 350 ilp: 88700 cycles
+AEAD 350 ilp IOPs: 565746
+
+Size: 32768 bytes
+AEAD 350 ilp: 176605 cycles
+AEAD 350 ilp IOPs: 1130866
+
+Size: 65536 bytes
+AEAD 350 ilp: 352278 cycles
+AEAD 350 ilp IOPs: 2261106
+
+Size: 131072 bytes
+AEAD 350 ilp: 703355 cycles
+AEAD 350 ilp IOPs: 4521586
+
+Size: 262144 bytes
+AEAD 350 ilp: 1405813 cycles
+AEAD 350 ilp IOPs: 9042546
+
+Size: 524288 bytes
+AEAD 350 ilp: 2815014 cycles
+AEAD 350 ilp IOPs: 18084467
+
+Size: 1048576 bytes
+AEAD 350 ilp: 5665630 cycles
+AEAD 350 ilp IOPs: 36168308
+
+Size: 2097152 bytes
+AEAD 350 ilp: 11340768 cycles
+AEAD 350 ilp IOPs: 72335991
+
+Size: 4194304 bytes
+AEAD 350 ilp: 22780254 cycles
+AEAD 350 ilp IOPs: 144671356
+
+Size: 8388608 bytes
+AEAD 350 ilp: 45844370 cycles
+AEAD 350 ilp IOPs: 289342086
+
+Size: 16777216 bytes
+AEAD 350 ilp: 91859057 cycles
+AEAD 350 ilp IOPs: 578683547
+
+Size: 33554432 bytes
+AEAD 350 ilp: 183601154 cycles
+AEAD 350 ilp IOPs: 1157366469
+
+Size: 67108864 bytes
+AEAD 350 ilp: 367113929 cycles
+AEAD 350 ilp IOPs: 2314732313

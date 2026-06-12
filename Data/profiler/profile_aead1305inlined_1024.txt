@@ -1,0 +1,16 @@
+
+Profile: AEAD 1305 inlined
+Total:   0.310 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.003        0.000        0.034        0.300    1.18%
+2 one-time MAC key                  0.014        0.100        0.136        0.300    4.71%
+3 encrypt plaintext                 0.194        1.900        1.937        2.300   67.02%
+4 compute Poly1305 tag              0.058        0.500        0.584        3.100   20.21%
+5 other overhead                    0.020        0.100        0.199        0.400    6.89%
+
+Function:       AEAD 1305 inlined
+Profile style:  internal phases
+Plaintext size: 1024 bytes
+Measured runs:  100

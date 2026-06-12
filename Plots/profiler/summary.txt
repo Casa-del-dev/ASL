@@ -1,0 +1,7 @@
+Analysis output generation summary
+
+Profiler folder: Plots/profiler
+Profiler modes: aead350baseline, aead350avx512, aead1305baseline, aead1305avx512
+
+Skipped profiler modes:
+none

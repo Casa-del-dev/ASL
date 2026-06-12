@@ -1,0 +1,9 @@
+aead350baseline
+aead350inlined
+aead350cache
+aead350precompute
+aead350aliasing
+aead350unroll
+aead350intrinsics
+aead350ilp
+aead350avx512

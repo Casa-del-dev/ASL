@@ -1,0 +1,76 @@
+
+Size: 256 bytes
+AEAD 1305 best: 1833 cycles
+AEAD 1305 best IOPs: 9132
+
+Size: 512 bytes
+AEAD 1305 best: 2291 cycles
+AEAD 1305 best IOPs: 16261
+
+Size: 1024 bytes
+AEAD 1305 best: 4018 cycles
+AEAD 1305 best IOPs: 30519
+
+Size: 2048 bytes
+AEAD 1305 best: 7470 cycles
+AEAD 1305 best IOPs: 59035
+
+Size: 4096 bytes
+AEAD 1305 best: 14375 cycles
+AEAD 1305 best IOPs: 116067
+
+Size: 8192 bytes
+AEAD 1305 best: 28211 cycles
+AEAD 1305 best IOPs: 230131
+
+Size: 16384 bytes
+AEAD 1305 best: 55839 cycles
+AEAD 1305 best IOPs: 458259
+
+Size: 32768 bytes
+AEAD 1305 best: 111250 cycles
+AEAD 1305 best IOPs: 914515
+
+Size: 65536 bytes
+AEAD 1305 best: 221635 cycles
+AEAD 1305 best IOPs: 1827027
+
+Size: 131072 bytes
+AEAD 1305 best: 442672 cycles
+AEAD 1305 best IOPs: 3652051
+
+Size: 262144 bytes
+AEAD 1305 best: 884837 cycles
+AEAD 1305 best IOPs: 7302099
+
+Size: 524288 bytes
+AEAD 1305 best: 1773650 cycles
+AEAD 1305 best IOPs: 14602196
+
+Size: 1048576 bytes
+AEAD 1305 best: 3614572 cycles
+AEAD 1305 best IOPs: 29202390
+
+Size: 2097152 bytes
+AEAD 1305 best: 7203267 cycles
+AEAD 1305 best IOPs: 58402778
+
+Size: 4194304 bytes
+AEAD 1305 best: 14389723 cycles
+AEAD 1305 best IOPs: 116803554
+
+Size: 8388608 bytes
+AEAD 1305 best: 28755461 cycles
+AEAD 1305 best IOPs: 233605106
+
+Size: 16777216 bytes
+AEAD 1305 best: 57566606 cycles
+AEAD 1305 best IOPs: 467208209
+
+Size: 33554432 bytes
+AEAD 1305 best: 115185151 cycles
+AEAD 1305 best IOPs: 934414416
+
+Size: 67108864 bytes
+AEAD 1305 best: 230251885 cycles
+AEAD 1305 best IOPs: 1868826830

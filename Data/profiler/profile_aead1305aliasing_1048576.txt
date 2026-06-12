@@ -1,0 +1,16 @@
+
+Profile: AEAD 1305 aliasing
+Total:   276.145 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.005        0.000        0.052        0.200    0.00%
+2 one-time MAC key                  0.016        0.100        0.164        0.400    0.01%
+3 encrypt plaintext               201.285     1933.100     2012.853     3157.400   72.91%
+4 compute Poly1305 tag             51.958      509.600      519.577      618.200   18.82%
+5 other overhead                   22.816      194.900      228.164      310.900    8.26%
+
+Function:       AEAD 1305 aliasing
+Profile style:  internal phases
+Plaintext size: 1048576 bytes
+Measured runs:  100

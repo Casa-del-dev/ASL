@@ -1,0 +1,13 @@
+
+Profile: OpenSSL AEAD 1305
+Total:   3.217 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+function call                       3.213        1.500       32.128     3054.800  100.00%
+
+Function:       OpenSSL AEAD 1305
+Profile style:  whole function
+Plaintext size: 1024 bytes
+Measured runs:  100
+Average call:   32.128 us

@@ -1,0 +1,190 @@
+
+Size: 256 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 3249
+	 instructions: 8105
+	 perf_ipc: 2.494614
+	 L1 loads: 142123
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 512 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 3594
+	 instructions: 8622
+	 perf_ipc: 2.398998
+	 L1 loads: 144123
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 1024 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 3770
+	 instructions: 9212
+	 perf_ipc: 2.443501
+	 L1 loads: 143223
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 2048 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 4601
+	 instructions: 10821
+	 perf_ipc: 2.351880
+	 L1 loads: 146923
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 4096 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 6277
+	 instructions: 14039
+	 perf_ipc: 2.236578
+	 L1 loads: 154323
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 8192 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 9560
+	 instructions: 20475
+	 perf_ipc: 2.141736
+	 L1 loads: 169124
+	 L1 miss pct: 0.000591
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 16384 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 16227
+	 instructions: 33347
+	 perf_ipc: 2.055032
+	 L1 loads: 198725
+	 L1 miss pct: 0.027676
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 32768 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 29676
+	 instructions: 59091
+	 perf_ipc: 1.991205
+	 L1 loads: 257925
+	 L1 miss pct: 0.489290
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 65536 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 56580
+	 instructions: 110579
+	 perf_ipc: 1.954383
+	 L1 loads: 376326
+	 L1 miss pct: 0.859893
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 131072 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 109494
+	 instructions: 213555
+	 perf_ipc: 1.950381
+	 L1 loads: 613130
+	 L1 miss pct: 1.028656
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 262144 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 215826
+	 instructions: 419507
+	 perf_ipc: 1.943728
+	 L1 loads: 1086734
+	 L1 miss pct: 1.145819
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 524288 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 430609
+	 instructions: 831411
+	 perf_ipc: 1.930779
+	 L1 loads: 2033946
+	 L1 miss pct: 1.216453
+	 LLC loads: 68
+	 LLC miss pct: 0.000000
+
+Size: 1048576 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 864412
+	 instructions: 1655220
+	 perf_ipc: 1.914851
+	 L1 loads: 3928369
+	 L1 miss pct: 1.255839
+	 LLC loads: 233
+	 LLC miss pct: 0.000000
+
+Size: 2097152 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 1746363
+	 instructions: 3302836
+	 perf_ipc: 1.891265
+	 L1 loads: 7717215
+	 L1 miss pct: 1.276367
+	 LLC loads: 403
+	 LLC miss pct: 10.669975
+
+Size: 4194304 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 3674827
+	 instructions: 6598069
+	 perf_ipc: 1.795477
+	 L1 loads: 15294877
+	 L1 miss pct: 1.287627
+	 LLC loads: 1301
+	 LLC miss pct: 42.582629
+
+Size: 8388608 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 7340654
+	 instructions: 13188534
+	 perf_ipc: 1.796643
+	 L1 loads: 30450230
+	 L1 miss pct: 1.294512
+	 LLC loads: 4701
+	 LLC miss pct: 84.896830
+
+Size: 16777216 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 14779288
+	 instructions: 26369465
+	 perf_ipc: 1.784218
+	 L1 loads: 60760941
+	 L1 miss pct: 1.297197
+	 LLC loads: 10110
+	 LLC miss pct: 91.918892
+
+Size: 33554432 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 29672040
+	 instructions: 52731328
+	 perf_ipc: 1.777139
+	 L1 loads: 121382367
+	 L1 miss pct: 1.298548
+	 LLC loads: 21191
+	 LLC miss pct: 95.469775
+
+Size: 67108864 bytes
+OpenSSL AEAD 1305:
+	 perf_cycles: 59863753
+	 instructions: 105455052
+	 perf_ipc: 1.761584
+	 L1 loads: 242625229
+	 L1 miss pct: 1.299237
+	 LLC loads: 43184
+	 LLC miss pct: 97.012783

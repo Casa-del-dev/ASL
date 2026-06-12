@@ -1,0 +1,76 @@
+
+Size: 256 bytes
+AEAD 350 baseline: 4901 cycles
+AEAD 350 baseline IOPs: 13243
+
+Size: 512 bytes
+AEAD 350 baseline: 8946 cycles
+AEAD 350 baseline IOPs: 23887
+
+Size: 1024 bytes
+AEAD 350 baseline: 17000 cycles
+AEAD 350 baseline IOPs: 45175
+
+Size: 2048 bytes
+AEAD 350 baseline: 33186 cycles
+AEAD 350 baseline IOPs: 87751
+
+Size: 4096 bytes
+AEAD 350 baseline: 65640 cycles
+AEAD 350 baseline IOPs: 172903
+
+Size: 8192 bytes
+AEAD 350 baseline: 130155 cycles
+AEAD 350 baseline IOPs: 343207
+
+Size: 16384 bytes
+AEAD 350 baseline: 259714 cycles
+AEAD 350 baseline IOPs: 683815
+
+Size: 32768 bytes
+AEAD 350 baseline: 523223 cycles
+AEAD 350 baseline IOPs: 1365031
+
+Size: 65536 bytes
+AEAD 350 baseline: 1054967 cycles
+AEAD 350 baseline IOPs: 2727463
+
+Size: 131072 bytes
+AEAD 350 baseline: 2109836 cycles
+AEAD 350 baseline IOPs: 5452327
+
+Size: 262144 bytes
+AEAD 350 baseline: 4226356 cycles
+AEAD 350 baseline IOPs: 10902055
+
+Size: 524288 bytes
+AEAD 350 baseline: 8473879 cycles
+AEAD 350 baseline IOPs: 21801511
+
+Size: 1048576 bytes
+AEAD 350 baseline: 17088987 cycles
+AEAD 350 baseline IOPs: 43600423
+
+Size: 2097152 bytes
+AEAD 350 baseline: 34337435 cycles
+AEAD 350 baseline IOPs: 87198247
+
+Size: 4194304 bytes
+AEAD 350 baseline: 68899309 cycles
+AEAD 350 baseline IOPs: 174393895
+
+Size: 8388608 bytes
+AEAD 350 baseline: 137650547 cycles
+AEAD 350 baseline IOPs: 348785191
+
+Size: 16777216 bytes
+AEAD 350 baseline: 274963079 cycles
+AEAD 350 baseline IOPs: 697567783
+
+Size: 33554432 bytes
+AEAD 350 baseline: 587469379 cycles
+AEAD 350 baseline IOPs: 1395132967
+
+Size: 67108864 bytes
+AEAD 350 baseline: 1175371308 cycles
+AEAD 350 baseline IOPs: 2790263335

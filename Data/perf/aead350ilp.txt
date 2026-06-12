@@ -1,0 +1,190 @@
+
+Size: 256 bytes
+AEAD 350 ilp:
+	 perf_cycles: 3603
+	 instructions: 10880
+	 perf_ipc: 3.019706
+	 L1 loads: 160624
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 512 bytes
+AEAD 350 ilp:
+	 perf_cycles: 3684
+	 instructions: 10773
+	 perf_ipc: 2.924267
+	 L1 loads: 224123
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 1024 bytes
+AEAD 350 ilp:
+	 perf_cycles: 6414
+	 instructions: 18772
+	 perf_ipc: 2.926723
+	 L1 loads: 414024
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 2048 bytes
+AEAD 350 ilp:
+	 perf_cycles: 11791
+	 instructions: 34770
+	 perf_ipc: 2.948859
+	 L1 loads: 793824
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 4096 bytes
+AEAD 350 ilp:
+	 perf_cycles: 22654
+	 instructions: 66766
+	 perf_ipc: 2.947206
+	 L1 loads: 1553424
+	 L1 miss pct: 0.000000
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 8192 bytes
+AEAD 350 ilp:
+	 perf_cycles: 44263
+	 instructions: 130758
+	 perf_ipc: 2.954115
+	 L1 loads: 3072625
+	 L1 miss pct: 0.000065
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 16384 bytes
+AEAD 350 ilp:
+	 perf_cycles: 87826
+	 instructions: 258742
+	 perf_ipc: 2.946075
+	 L1 loads: 6111027
+	 L1 miss pct: 0.000376
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 32768 bytes
+AEAD 350 ilp:
+	 perf_cycles: 174461
+	 instructions: 514710
+	 perf_ipc: 2.950287
+	 L1 loads: 12187830
+	 L1 miss pct: 0.008361
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 65536 bytes
+AEAD 350 ilp:
+	 perf_cycles: 348729
+	 instructions: 1026646
+	 perf_ipc: 2.943965
+	 L1 loads: 24341439
+	 L1 miss pct: 0.008426
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 131072 bytes
+AEAD 350 ilp:
+	 perf_cycles: 694306
+	 instructions: 2050518
+	 perf_ipc: 2.953335
+	 L1 loads: 48648653
+	 L1 miss pct: 0.008426
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 262144 bytes
+AEAD 350 ilp:
+	 perf_cycles: 1398053
+	 instructions: 4098263
+	 perf_ipc: 2.931407
+	 L1 loads: 97263082
+	 L1 miss pct: 0.008425
+	 LLC loads: 0
+	 LLC miss pct: -nan
+
+Size: 524288 bytes
+AEAD 350 ilp:
+	 perf_cycles: 2797842
+	 instructions: 8193751
+	 perf_ipc: 2.928597
+	 L1 loads: 194491939
+	 L1 miss pct: 0.008428
+	 LLC loads: 88
+	 LLC miss pct: 0.000000
+
+Size: 1048576 bytes
+AEAD 350 ilp:
+	 perf_cycles: 5592910
+	 instructions: 16384728
+	 perf_ipc: 2.929553
+	 L1 loads: 388949659
+	 L1 miss pct: 0.008431
+	 LLC loads: 237
+	 LLC miss pct: 0.000000
+
+Size: 2097152 bytes
+AEAD 350 ilp:
+	 perf_cycles: 11191403
+	 instructions: 32766683
+	 perf_ipc: 2.927844
+	 L1 loads: 777865093
+	 L1 miss pct: 0.008430
+	 LLC loads: 390
+	 LLC miss pct: 1.538462
+
+Size: 4194304 bytes
+AEAD 350 ilp:
+	 perf_cycles: 22523634
+	 instructions: 65530592
+	 perf_ipc: 2.909415
+	 L1 loads: 1555695975
+	 L1 miss pct: 0.008447
+	 LLC loads: 787
+	 LLC miss pct: 24.396442
+
+Size: 8388608 bytes
+AEAD 350 ilp:
+	 perf_cycles: 45283555
+	 instructions: 131058409
+	 perf_ipc: 2.894172
+	 L1 loads: 3111357723
+	 L1 miss pct: 0.008445
+	 LLC loads: 1394
+	 LLC miss pct: 70.659971
+
+Size: 16777216 bytes
+AEAD 350 ilp:
+	 perf_cycles: 90724896
+	 instructions: 262114044
+	 perf_ipc: 2.889108
+	 L1 loads: 6222681226
+	 L1 miss pct: 0.008445
+	 LLC loads: 2925
+	 LLC miss pct: 87.384615
+
+Size: 33554432 bytes
+AEAD 350 ilp:
+	 perf_cycles: 181783161
+	 instructions: 524225314
+	 perf_ipc: 2.883795
+	 L1 loads: 12445328257
+	 L1 miss pct: 0.008445
+	 LLC loads: 5979
+	 LLC miss pct: 92.373307
+
+Size: 67108864 bytes
+AEAD 350 ilp:
+	 perf_cycles: 364395771
+	 instructions: 1048447855
+	 perf_ipc: 2.877223
+	 L1 loads: 24890622283
+	 L1 miss pct: 0.008445
+	 LLC loads: 12025
+	 LLC miss pct: 95.459459

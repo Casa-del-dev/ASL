@@ -1,0 +1,16 @@
+
+Profile: AEAD 350 precompute
+Total:   450.909 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.005        0.000        0.055        0.300    0.00%
+2 one-time MAC key                  0.017        0.100        0.165        0.600    0.00%
+3 encrypt plaintext               200.633     1948.200     2006.333     3301.300   44.50%
+4 compute Poly350 tag             228.744     2209.500     2287.441     3147.200   50.74%
+5 other overhead                   21.444      174.100      214.436      304.200    4.76%
+
+Function:       AEAD 350 precompute
+Profile style:  internal phases
+Plaintext size: 1048576 bytes
+Measured runs:  100

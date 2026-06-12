@@ -1,0 +1,16 @@
+
+Profile: AEAD 350 baseline
+Total:   716.830 ms
+
+section                          total ms       min us      mean us       max us   mean %
+--------------------------------------------------------------------------------
+1 key setup                         0.015        0.069        0.154        0.623    0.00%
+2 one-time MAC key                  0.032        0.227        0.323        0.592    0.00%
+3 encrypt plaintext               324.017     3178.424     3240.174     3729.884   45.21%
+4 compute Poly350 tag             380.257     3707.695     3802.571     4799.108   53.05%
+5 other overhead                   12.447      100.472      124.472      576.856    1.74%
+
+Function:       AEAD 350 baseline
+Profile style:  internal phases
+Plaintext size: 1048576 bytes
+Measured runs:  100
